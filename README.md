@@ -1,5 +1,8 @@
 # CFS Fork of BOLODSP
 
+Originally forked from: https://github.com/D-TACQ/BOLODSP
+But then was severed and turned private in order to transfer the repo to the cfs-energy-internal org.
+
 Contains changes made to support CFS's usage of the BOLODSP package and DTACQ BOLO8 units.
 
 See relevant confluence page: https://cfsenergy.atlassian.net/wiki/spaces/SPARC/pages/3660153059/Kevin+s+DTACQ+BOLO8+User+s+Guide
